@@ -18,6 +18,20 @@
   <link rel="preload" href="assets/fonts/condensed.ttf" as="font" type="font/ttf" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
+<style>
+  .case { background:var(--paper); color:var(--ink) }
+  .case .case-author p, .case .expertise p, .case .project-body { color:#393939 }
+  .case .project-body p:first-child { color:var(--ink) }
+  .case .project, .case .read-project { border-color:var(--line) }
+  .case .project-copy b { color:var(--red) }
+  .case .read-project::after, .case .text-link span { color:var(--small-red) }
+  .case .project summary:hover .read-project { border-color:var(--red) }
+  .films { background:var(--ink); color:var(--paper); --small-red:#ff514a; --line:#ffffff50 }
+  .films .case-author p { color:#d5d4ce }
+  .films .other-films summary span, .films .other-films summary:hover { color:var(--paper) }
+  .films .portfolio-video { background: #222 var(--cover) center / cover no-repeat }
+  .portfolio { border-top:0 }
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
@@ -44,41 +58,9 @@
     <div class="hero-copy">
       <p>Jesteśmy duetem od strategii i&nbsp;produkcji. Tworzymy rolki, reklamy, UGC i&nbsp;zdjęcia.</p>
       <div class="actions">
-        <a class="button" href="#filmy">Poznaj nasze realizacje <span aria-hidden="true">↓</span></a>
+        <a class="button" href="#suntago">Poznaj nasze realizacje <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-  </section>
-
-  <section class="films wrap section" id="filmy" aria-labelledby="films-title">
-    <div class="case-head">
-      <div>
-        <h2 class="display" id="films-title">Wideo w pionie</h2>
-        <button class="pause-films" type="button" aria-controls="reels">Wstrzymaj rolki</button>
-      </div>
-        <div class="case-author">
-          <span class="krystian-photo"><img src="assets/prezka/krystian.png" alt="" width="280" height="360" loading="lazy"></span>
-          <div><h3>Krystian Pakieła</h3><p>Operator, Art Director i fotograf</p></div>
-        </div>
-    </div>
-    <div class="films-grid" id="reels" tabindex="0" role="group" aria-label="Rolki">
-      <article class="film-card" data-film="showreel"><video class="portfolio-video" width="540" height="960" poster="assets/prezka/showreel.jpg" muted loop playsinline controls preload="none" aria-label="Showreel — Przekrój realizacji" data-src="assets/video/showreel.mp4"><source src="assets/video/showreel.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/showreel.mp4">Otwórz film Showreel</a>.</video><h3 class="film-caption">Showreel</h3></article>
-      <article class="film-card" data-film="spedz-dzien"><video class="portfolio-video" width="540" height="960" poster="assets/prezka/spedz-dzien.jpg" muted loop playsinline controls preload="none" aria-label="Spędź dzień — Dzień z życia" data-src="assets/video/spedz-dzien.mp4"><source src="assets/video/spedz-dzien.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/spedz-dzien.mp4">Otwórz film Spędź dzień</a>.</video><h3 class="film-caption">Spędź dzień</h3></article>
-      <article class="film-card" data-film="fiskars"><video class="portfolio-video" width="540" height="960" poster="assets/video/fiskars.jpg" muted loop playsinline controls preload="none" aria-label="Kampania Fiskars — Paweł Deląg" data-src="assets/video/fiskars.mp4"><source src="assets/video/fiskars.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/fiskars.mp4">Otwórz film Fiskars</a>.</video><h3 class="film-caption">Fiskars</h3></article>
-      <article class="film-card" data-film="smolna"><video class="portfolio-video" width="540" height="960" poster="assets/video/smolna.jpg" muted loop playsinline controls preload="none" aria-label="Smolna — David Löhlein" data-src="assets/video/smolna.mp4"><source src="assets/video/smolna.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/smolna.mp4">Otwórz film Smolna</a>.</video><h3 class="film-caption">Smolna</h3></article>
-      <article class="film-card" data-film="bar-b23"><video class="portfolio-video" width="540" height="960" poster="assets/video/bar-b23.jpg" muted loop playsinline controls preload="none" aria-label="Bar / B23 — UGC dla Taste Dictator" data-src="assets/video/bar-b23.mp4"><source src="assets/video/bar-b23.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/bar-b23.mp4">Otwórz film Bar / B23</a>.</video><h3 class="film-caption">Bar / B23</h3></article>
-    </div>
-    <details class="other-films">
-      <summary>Filmy w poziomie <span>7 realizacji</span></summary>
-      <div class="films-landscape">
-      <article class="film-card" data-film="niunia-kas"><video class="portfolio-video" width="1280" height="598" poster="assets/video/niunia-kas.jpg" muted loop playsinline controls preload="none" aria-label="Fashion Reel — 2026" data-src="assets/video/niunia-kas.mp4"><source src="assets/video/niunia-kas.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/niunia-kas.mp4">Otwórz film Fashion Reel</a>.</video><h3 class="film-caption">Fashion Reel</h3></article>
-      <article class="film-card" data-film="nespresso-kinoteka"><video class="portfolio-video" width="1280" height="720" poster="assets/video/nespresso-kinoteka.jpg" muted loop playsinline controls preload="none" aria-label="Nespresso × Kinoteka — Kawa i spotkania w Kinotece" data-src="assets/video/nespresso-kinoteka.mp4"><source src="assets/video/nespresso-kinoteka.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/nespresso-kinoteka.mp4">Otwórz film Nespresso × Kinoteka</a>.</video><h3 class="film-caption">Nespresso × Kinoteka</h3></article>
-      <article class="film-card" data-film="greenmax"><video class="portfolio-video" width="1280" height="720" poster="assets/video/greenmax.jpg" muted loop playsinline controls preload="none" aria-label="GreenMax — Materiał ekspercki" data-src="assets/video/greenmax.mp4"><source src="assets/video/greenmax.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/greenmax.mp4">Otwórz film GreenMax</a>.</video><h3 class="film-caption">GreenMax</h3></article>
-      <article class="film-card" data-film="czarek"><video class="portfolio-video" width="1280" height="720" poster="assets/video/czarek.jpg" muted loop playsinline controls preload="none" aria-label="AVORA CORE — podcast intro" data-src="assets/video/czarek.mp4"><source src="assets/video/czarek.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/czarek.mp4">Otwórz film AVORA CORE</a>.</video><h3 class="film-caption">AVORA CORE</h3></article>
-      <article class="film-card" data-film="bigram"><video class="portfolio-video" width="1280" height="720" poster="assets/video/bigram.jpg" muted loop playsinline controls preload="none" aria-label="BIGRAM — Film rekrutacyjny" data-src="assets/video/bigram.mp4"><source src="assets/video/bigram.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/bigram.mp4">Otwórz film BIGRAM</a>.</video><h3 class="film-caption">BIGRAM</h3></article>
-      <article class="film-card" data-film="rozlewnia-metali"><video class="portfolio-video" width="1280" height="720" poster="assets/video/rozlewnia-metali.jpg" muted loop playsinline controls preload="none" aria-label="Rozlewnia Metali — Film firmowy" data-src="assets/video/rozlewnia-metali.mp4"><source src="assets/video/rozlewnia-metali.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/rozlewnia-metali.mp4">Otwórz film Rozlewnia Metali</a>.</video><h3 class="film-caption">Rozlewnia Metali</h3></article>
-      <article class="film-card" data-film="gobrain"><video class="portfolio-video" width="1280" height="720" poster="assets/video/gobrain.jpg" muted loop playsinline controls preload="none" aria-label="GoBrain — Film edukacyjny" data-src="assets/video/gobrain.mp4"><source src="assets/video/gobrain.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/gobrain.mp4">Otwórz film GoBrain</a>.</video><h3 class="film-caption">GoBrain</h3></article>
-      </div>
-    </details>
   </section>
 
   <section class="case" id="suntago" aria-labelledby="case-title">
@@ -166,6 +148,40 @@
         <article><h3>Kampanie i reklama</h3><p>Dobiera twórców, przygotowuje briefy i koordynuje produkcję. Planuje i prowadzi płatne kampanie na platformach Meta, LinkedIn i TikTok.</p></article>
       </div>
       <a class="text-link" href="#strategia">Pakiety strategiczne <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
+
+  <section class="films" id="filmy" aria-labelledby="films-title">
+    <div class="wrap section">
+    <div class="case-head">
+      <div>
+        <h2 class="display" id="films-title">Wideo w pionie</h2>
+        <button class="pause-films" type="button" aria-controls="reels">Wstrzymaj rolki</button>
+      </div>
+        <div class="case-author">
+          <span class="krystian-photo"><img src="assets/prezka/krystian.png" alt="" width="280" height="360" loading="lazy"></span>
+          <div><h3>Krystian Pakieła</h3><p>Operator, Art Director i fotograf</p></div>
+        </div>
+    </div>
+    <div class="films-grid" id="reels" tabindex="0" role="group" aria-label="Rolki">
+      <article class="film-card" data-film="showreel"><video class="portfolio-video" width="540" height="960" poster="assets/prezka/showreel.jpg" style="--cover:url('assets/prezka/showreel.jpg')"  muted loop playsinline controls preload="none" aria-label="Showreel — Przekrój realizacji" data-src="assets/video/showreel.mp4"><source src="assets/video/showreel.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/showreel.mp4">Otwórz film Showreel</a>.</video><h3 class="film-caption">Showreel</h3></article>
+      <article class="film-card" data-film="spedz-dzien"><video class="portfolio-video" width="540" height="960" poster="assets/prezka/spedz-dzien.jpg" style="--cover:url('assets/prezka/spedz-dzien.jpg')"  muted loop playsinline controls preload="none" aria-label="Spędź dzień — Dzień z życia" data-src="assets/video/spedz-dzien.mp4"><source src="assets/video/spedz-dzien.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/spedz-dzien.mp4">Otwórz film Spędź dzień</a>.</video><h3 class="film-caption">Spędź dzień</h3></article>
+      <article class="film-card" data-film="fiskars"><video class="portfolio-video" width="540" height="960" poster="assets/video/fiskars.jpg" style="--cover:url('assets/video/fiskars.jpg')"  muted loop playsinline controls preload="none" aria-label="Kampania Fiskars — Paweł Deląg" data-src="assets/video/fiskars.mp4"><source src="assets/video/fiskars.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/fiskars.mp4">Otwórz film Fiskars</a>.</video><h3 class="film-caption">Fiskars</h3></article>
+      <article class="film-card" data-film="smolna"><video class="portfolio-video" width="540" height="960" poster="assets/video/smolna.jpg" style="--cover:url('assets/video/smolna.jpg')"  muted loop playsinline controls preload="none" aria-label="Smolna — David Löhlein" data-src="assets/video/smolna.mp4"><source src="assets/video/smolna.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/smolna.mp4">Otwórz film Smolna</a>.</video><h3 class="film-caption">Smolna</h3></article>
+      <article class="film-card" data-film="bar-b23"><video class="portfolio-video" width="540" height="960" poster="assets/video/bar-b23.jpg" style="--cover:url('assets/video/bar-b23.jpg')"  muted loop playsinline controls preload="none" aria-label="Bar / B23 — UGC dla Taste Dictator" data-src="assets/video/bar-b23.mp4"><source src="assets/video/bar-b23.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/bar-b23.mp4">Otwórz film Bar / B23</a>.</video><h3 class="film-caption">Bar / B23</h3></article>
+    </div>
+    <details class="other-films">
+      <summary>Filmy w poziomie <span>7 realizacji</span></summary>
+      <div class="films-landscape">
+      <article class="film-card" data-film="niunia-kas"><video class="portfolio-video" width="1280" height="598" poster="assets/video/niunia-kas.jpg" style="--cover:url('assets/video/niunia-kas.jpg')"  muted loop playsinline controls preload="none" aria-label="Fashion Reel — 2026" data-src="assets/video/niunia-kas.mp4"><source src="assets/video/niunia-kas.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/niunia-kas.mp4">Otwórz film Fashion Reel</a>.</video><h3 class="film-caption">Fashion Reel</h3></article>
+      <article class="film-card" data-film="nespresso-kinoteka"><video class="portfolio-video" width="1280" height="720" poster="assets/video/nespresso-kinoteka.jpg" style="--cover:url('assets/video/nespresso-kinoteka.jpg')"  muted loop playsinline controls preload="none" aria-label="Nespresso × Kinoteka — Kawa i spotkania w Kinotece" data-src="assets/video/nespresso-kinoteka.mp4"><source src="assets/video/nespresso-kinoteka.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/nespresso-kinoteka.mp4">Otwórz film Nespresso × Kinoteka</a>.</video><h3 class="film-caption">Nespresso × Kinoteka</h3></article>
+      <article class="film-card" data-film="greenmax"><video class="portfolio-video" width="1280" height="720" poster="assets/video/greenmax.jpg" style="--cover:url('assets/video/greenmax.jpg')"  muted loop playsinline controls preload="none" aria-label="GreenMax — Materiał ekspercki" data-src="assets/video/greenmax.mp4"><source src="assets/video/greenmax.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/greenmax.mp4">Otwórz film GreenMax</a>.</video><h3 class="film-caption">GreenMax</h3></article>
+      <article class="film-card" data-film="czarek"><video class="portfolio-video" width="1280" height="720" poster="assets/video/czarek.jpg" style="--cover:url('assets/video/czarek.jpg')"  muted loop playsinline controls preload="none" aria-label="AVORA CORE — podcast intro" data-src="assets/video/czarek.mp4"><source src="assets/video/czarek.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/czarek.mp4">Otwórz film AVORA CORE</a>.</video><h3 class="film-caption">AVORA CORE</h3></article>
+      <article class="film-card" data-film="bigram"><video class="portfolio-video" width="1280" height="720" poster="assets/video/bigram.jpg" style="--cover:url('assets/video/bigram.jpg')"  muted loop playsinline controls preload="none" aria-label="BIGRAM — Film rekrutacyjny" data-src="assets/video/bigram.mp4"><source src="assets/video/bigram.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/bigram.mp4">Otwórz film BIGRAM</a>.</video><h3 class="film-caption">BIGRAM</h3></article>
+      <article class="film-card" data-film="rozlewnia-metali"><video class="portfolio-video" width="1280" height="720" poster="assets/video/rozlewnia-metali.jpg" style="--cover:url('assets/video/rozlewnia-metali.jpg')"  muted loop playsinline controls preload="none" aria-label="Rozlewnia Metali — Film firmowy" data-src="assets/video/rozlewnia-metali.mp4"><source src="assets/video/rozlewnia-metali.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/rozlewnia-metali.mp4">Otwórz film Rozlewnia Metali</a>.</video><h3 class="film-caption">Rozlewnia Metali</h3></article>
+      <article class="film-card" data-film="gobrain"><video class="portfolio-video" width="1280" height="720" poster="assets/video/gobrain.jpg" style="--cover:url('assets/video/gobrain.jpg')"  muted loop playsinline controls preload="none" aria-label="GoBrain — Film edukacyjny" data-src="assets/video/gobrain.mp4"><source src="assets/video/gobrain.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/gobrain.mp4">Otwórz film GoBrain</a>.</video><h3 class="film-caption">GoBrain</h3></article>
+      </div>
+    </details>
     </div>
   </section>
 
