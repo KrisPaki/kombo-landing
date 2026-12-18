@@ -3,75 +3,214 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <meta name="theme-color" content="#f7f7f7">
-  <title>KOMBO.unit — fotografia, video i strategia dla food & coffee</title>
-  <meta name="description" content="Michał Traczyk i Krystian Pakieła. Łączymy strategię z fotografią i video dla restauracji, kawiarni i marek spożywczych. Od pomysłu po publikację.">
-  <meta property="og:title" content="KOMBO.unit — dobry content zaczyna się od dobrego KOMBO.">
-  <meta property="og:description" content="Fotografia, video, strategia i social media dla food & coffee. Poznaj duet Michała Traczyka i Krystiana Pakieły.">
+  <meta name="theme-color" content="#101010">
+  <title>KOMBO.unit — strategia, pionowe wideo, reklamy i UGC</title>
+  <meta name="description" content="Michał Traczyk i Krystian Pakieła. Tworzymy rolki, reklamy, UGC i zdjęcia dla marek. Od strategii i scenariusza po montaż i prowadzenie profilu.">
+  <meta property="og:title" content="KOMBO.unit — Strategia i produkcja">
+  <meta property="og:description" content="Pionowe wideo, reklamy i UGC. Zobacz, jak łączymy strategię z produkcją.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pl_PL">
-  <meta property="og:image" content="https://kombounit.pl/assets/food-15.webp">
+  <meta property="og:image" content="https://kombounit.pl/assets/prezka/okladka.webp">
   <meta property="og:url" content="https://kombounit.pl/">
   <link rel="canonical" href="https://kombounit.pl/">
   <link rel="icon" href="assets/favicon.svg?v=20261214" type="image/svg+xml">
-  <link rel="preload" href="assets/poppins-bold.ttf" as="font" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css?v=20261214">
+  <link rel="preload" href="assets/fonts/expanded.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/condensed.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="style.css">
   <script src="app.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Przejdź do treści</a>
-<header class="header wrap">
-  <nav class="nav" aria-label="Nawigacja główna">
-    <a class="logo" href="#" aria-label="KOMBO.unit — początek strony"><img src="assets/kombo-unit.svg" width="1804" height="164" alt="KOMBO.unit"></a>
-    <div class="nav-links"><a href="#filmy">Video</a><a href="#realizacje">Foto</a><a href="#oferta">Oferta</a><a href="#duet">Duet</a></div>
-    <a class="nav-contact" href="#kontakt">Pogadajmy <span aria-hidden="true">↗</span></a>
+<header class="header">
+  <nav class="nav wrap" aria-label="Nawigacja główna">
+    <div class="nav-links" id="nav-links"><a href="#suntago">Strategia</a><a href="#filmy">Wideo</a><a href="#realizacje">Foto</a><a href="#oferta">Oferta</a><a href="#duet">Duet</a></div>
+    <a class="nav-contact" href="#kontakt">Kontakt <span aria-hidden="true">↗</span></a>
+    <button class="menu" aria-expanded="false" aria-controls="nav-links" type="button">Menu</button>
   </nav>
 </header>
 <main id="main">
-  <section class="hero wrap" aria-labelledby="hero-title">
-    <img class="wordmark" src="assets/kombo-unit.svg" width="1804" height="164" alt="" fetchpriority="high">
-    <div class="hero-layout">
-      <div class="hero-copy">
-        <p class="context"><span aria-hidden="true">●</span> Dla marek food & coffee</p>
-        <h1 id="hero-title">Robimy <br>apetyt na<br>Twoją markę.</h1>
-        <p>Ty tworzysz smak. My przekładamy go na zdjęcia, video i komunikację, po które chce się sięgnąć.</p>
-        <div class="actions"><a class="button dark" href="#realizacje">Zobacz realizacje <span aria-hidden="true">↘</span></a><a class="text-link" href="#filmy">Zobacz filmy ↗</a></div>
-        <p class="hero-signature">Michał Traczyk & Krystian Pakieła<br><span>Strategia + produkcja. Jeden duet.</span></p>
-      </div>
-      <div class="hero-images">
-        <figure class="hero-food"><img src="assets/food-15.webp" alt="Espresso nalewane z ekspresu do białej filiżanki" width="566" height="850" fetchpriority="high"><figcaption>Espresso & detail</figcaption></figure>
-        <figure class="hero-coffee"><img src="assets/food-38.webp" alt="Barista wlewający mleko do filiżanki kawy" width="700" height="467" fetchpriority="high"><figcaption>Food & coffee</figcaption></figure>
-        <span class="image-sticker" aria-hidden="true">DOBRE<br>KOMBO.</span>
+  <section class="hero" aria-labelledby="hero-title">
+    <h1 class="masthead" id="hero-title"><img src="assets/kombo-11.svg" width="1162" height="164" alt="KOMBO.unit"></h1>
+    <div class="cover">
+      <img class="cover-photo" src="assets/prezka/okladka.webp" srcset="assets/prezka/okladka-sm.webp 800w, assets/prezka/okladka.webp 1520w" sizes="(max-width:760px) 100vw, (max-width:2200px) 78vw, 1716px" alt="Michał i Krystian z KOMBO w bokserskich pozach przed obiektywem" width="1520" height="1751" fetchpriority="high">
+      <button class="play-reel" type="button" aria-label="Odtwórz showreel z dźwiękiem" aria-haspopup="dialog">
+        <svg viewBox="0 0 120 120" aria-hidden="true">
+          <defs><path id="circle" d="M60 60m-44 0a44 44 0 1 1 88 0a44 44 0 1 1 -88 0"/></defs>
+          <text><textPath href="#circle" textLength="276">PLAY SHOWREEL • PLAY SHOWREEL • </textPath></text>
+          <path d="M47 36 85 60 47 84Z"/>
+        </svg>
+      </button>
+    </div>
+    <div class="hero-copy">
+      <p>Jesteśmy duetem od strategii i&nbsp;produkcji. Tworzymy rolki, reklamy, UGC i&nbsp;zdjęcia.</p>
+      <div class="actions">
+        <a class="button" href="#filmy">Poznaj nasze realizacje <span aria-hidden="true">↓</span></a>
       </div>
     </div>
-    <div class="hero-bottom"><span>Od pierwszego pomysłu do ostatniej publikacji.</span><span>Przewiń i poznaj nas <span aria-hidden="true">↓</span></span></div>
   </section>
 
   <section class="films wrap section" id="filmy" aria-labelledby="films-title">
-  <div class="section-heading"><div><h2 id="films-title">Apetyt<br>na więcej ruchu.</h2></div><div class="film-intro"><p>Kawa, produkt, przepis i historie marek. Tak wyglądają nasze realizacje w ruchu.</p><p class="playback-hint">Filmy startują bez dźwięku. W odtwarzaczu włączysz dźwięk, zatrzymasz film lub obejrzysz go na pełnym ekranie.</p></div></div>
-  <div class="films-featured"><article class="film-card" data-film="nespresso-kinoteka"><video class="portfolio-video" width="1280" height="720" poster="assets/video/nespresso-kinoteka.jpg" muted loop playsinline controls preload="none" aria-label="Nespresso × Kinoteka — Kawa i spotkania w Kinotece" data-src="assets/video/nespresso-kinoteka.mp4"><source src="assets/video/nespresso-kinoteka.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/nespresso-kinoteka.mp4">Otwórz film Nespresso × Kinoteka</a>.</video><div class="film-caption"><h3>Nespresso × Kinoteka</h3><p>Kawa i spotkania w Kinotece</p></div></article><article class="film-card" data-film="przepis-na-ciastka"><video class="portfolio-video" width="540" height="960" poster="assets/video/przepis-na-ciastka.jpg" muted loop playsinline controls preload="none" aria-label="Przepis na ciastka — Video kulinarne" data-src="assets/video/przepis-na-ciastka.mp4"><source src="assets/video/przepis-na-ciastka.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/przepis-na-ciastka.mp4">Otwórz film Przepis na ciastka</a>.</video><div class="film-caption"><h3>Przepis na ciastka</h3><p>Video kulinarne</p></div></article></div><div class="films-grid"><article class="film-card" data-film="showreel"><video class="portfolio-video" width="540" height="960" poster="assets/video/showreel.jpg" muted loop playsinline controls preload="none" aria-label="Showreel — Wybrane realizacje Krystiana Pakieły" data-src="assets/video/showreel.mp4"><source src="assets/video/showreel.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/showreel.mp4">Otwórz film Showreel</a>.</video><div class="film-caption"><h3>Showreel</h3><p>Wybrane realizacje Krystiana Pakieły</p></div></article><article class="film-card" data-film="spedz-dzien"><video class="portfolio-video" width="540" height="960" poster="assets/video/spedz-dzien.jpg" muted loop playsinline controls preload="none" aria-label="Spędź dzień — Historia opowiedziana w pionie" data-src="assets/video/spedz-dzien.mp4"><source src="assets/video/spedz-dzien.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/spedz-dzien.mp4">Otwórz film Spędź dzień</a>.</video><div class="film-caption"><h3>Spędź dzień</h3><p>Historia opowiedziana w pionie</p></div></article><article class="film-card" data-film="foremki"><video class="portfolio-video" width="540" height="960" poster="assets/video/foremki.jpg" muted loop playsinline controls preload="none" aria-label="Foremki — Produkt w kolorze" data-src="assets/video/foremki.mp4"><source src="assets/video/foremki.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/foremki.mp4">Otwórz film Foremki</a>.</video><div class="film-caption"><h3>Foremki</h3><p>Produkt w kolorze</p></div></article><article class="film-card" data-film="oddychanie"><video class="portfolio-video" width="540" height="960" poster="assets/video/oddychanie.jpg" muted loop playsinline controls preload="none" aria-label="Oddychanie — Pionowa realizacja video" data-src="assets/video/oddychanie.mp4"><source src="assets/video/oddychanie.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/oddychanie.mp4">Otwórz film Oddychanie</a>.</video><div class="film-caption"><h3>Oddychanie</h3><p>Pionowa realizacja video</p></div></article></div>
-  <h3 class="film-format-title" id="filmy-poziome">Realizacje w poziomie</h3>
-  <div class="films-landscape">
-    <article class="film-card" data-film="czarek"><video class="portfolio-video" width="1280" height="720" poster="assets/video/czarek.jpg" muted loop playsinline controls preload="none" aria-label="AVORA CORE — podcast intro" data-src="assets/video/czarek.mp4"><source src="assets/video/czarek.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/czarek.mp4">Otwórz film AVORA CORE</a>.</video><div class="film-caption"><h3>AVORA CORE</h3><p>podcast intro</p></div></article>
-    <article class="film-card" data-film="greenmax"><video class="portfolio-video" width="1280" height="720" poster="assets/video/greenmax.jpg" muted loop playsinline controls preload="none" aria-label="GreenMax — Materiał ekspercki" data-src="assets/video/greenmax.mp4"><source src="assets/video/greenmax.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/greenmax.mp4">Otwórz film GreenMax</a>.</video><div class="film-caption"><h3>GreenMax</h3><p>Materiał ekspercki</p></div></article>
-    <article class="film-card" data-film="niunia-kas"><video class="portfolio-video" width="1280" height="598" poster="assets/video/niunia-kas.jpg" muted loop playsinline controls preload="none" aria-label="Fashion Reel — 2026" data-src="assets/video/niunia-kas.mp4"><source src="assets/video/niunia-kas.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/niunia-kas.mp4">Otwórz film Fashion Reel</a>.</video><div class="film-caption"><h3>Fashion Reel</h3><p>2026</p></div></article>
-    <article class="film-card" data-film="rozlewnia-metali"><video class="portfolio-video" width="1280" height="720" poster="assets/video/rozlewnia-metali.jpg" muted loop playsinline controls preload="none" aria-label="Rozlewnia Metali — Film firmowy" data-src="assets/video/rozlewnia-metali.mp4"><source src="assets/video/rozlewnia-metali.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/rozlewnia-metali.mp4">Otwórz film Rozlewnia Metali</a>.</video><div class="film-caption"><h3>Rozlewnia Metali</h3><p>Film firmowy</p></div></article>
-    <article class="film-card" data-film="bigram"><video class="portfolio-video" width="1280" height="720" poster="assets/video/bigram.jpg" muted loop playsinline controls preload="none" aria-label="BIGRAM — Film rekrutacyjny" data-src="assets/video/bigram.mp4"><source src="assets/video/bigram.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/bigram.mp4">Otwórz film BIGRAM</a>.</video><div class="film-caption"><h3>BIGRAM</h3><p>Film rekrutacyjny</p></div></article>
-    <article class="film-card" data-film="gobrain"><video class="portfolio-video" width="1280" height="720" poster="assets/video/gobrain.jpg" muted loop playsinline controls preload="none" aria-label="GoBrain — Film edukacyjny" data-src="assets/video/gobrain.mp4"><source src="assets/video/gobrain.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/gobrain.mp4">Otwórz film GoBrain</a>.</video><div class="film-caption"><h3>GoBrain</h3><p>Film edukacyjny</p></div></article>
-  </div>
-</section>
+    <div class="case-head">
+      <div>
+        <h2 class="display" id="films-title">Wideo w pionie</h2>
+        <button class="pause-films" type="button" aria-controls="reels">Wstrzymaj rolki</button>
+      </div>
+        <div class="case-author">
+          <span class="krystian-photo"><img src="assets/prezka/krystian.png" alt="" width="280" height="360" loading="lazy"></span>
+          <div><h3>Krystian Pakieła</h3><p>Operator, Art Director i fotograf</p></div>
+        </div>
+    </div>
+    <div class="films-grid" id="reels" tabindex="0" role="group" aria-label="Rolki">
+      <article class="film-card" data-film="showreel"><video class="portfolio-video" width="540" height="960" poster="assets/prezka/showreel.jpg" muted loop playsinline controls preload="none" aria-label="Showreel — Przekrój realizacji" data-src="assets/video/showreel.mp4"><source src="assets/video/showreel.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/showreel.mp4">Otwórz film Showreel</a>.</video><h3 class="film-caption">Showreel</h3></article>
+      <article class="film-card" data-film="spedz-dzien"><video class="portfolio-video" width="540" height="960" poster="assets/prezka/spedz-dzien.jpg" muted loop playsinline controls preload="none" aria-label="Spędź dzień — Dzień z życia" data-src="assets/video/spedz-dzien.mp4"><source src="assets/video/spedz-dzien.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/spedz-dzien.mp4">Otwórz film Spędź dzień</a>.</video><h3 class="film-caption">Spędź dzień</h3></article>
+      <article class="film-card" data-film="fiskars"><video class="portfolio-video" width="540" height="960" poster="assets/video/fiskars.jpg" muted loop playsinline controls preload="none" aria-label="Kampania Fiskars — Paweł Deląg" data-src="assets/video/fiskars.mp4"><source src="assets/video/fiskars.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/fiskars.mp4">Otwórz film Fiskars</a>.</video><h3 class="film-caption">Fiskars</h3></article>
+      <article class="film-card" data-film="smolna"><video class="portfolio-video" width="540" height="960" poster="assets/video/smolna.jpg" muted loop playsinline controls preload="none" aria-label="Smolna — David Löhlein" data-src="assets/video/smolna.mp4"><source src="assets/video/smolna.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/smolna.mp4">Otwórz film Smolna</a>.</video><h3 class="film-caption">Smolna</h3></article>
+      <article class="film-card" data-film="bar-b23"><video class="portfolio-video" width="540" height="960" poster="assets/video/bar-b23.jpg" muted loop playsinline controls preload="none" aria-label="Bar / B23 — UGC dla Taste Dictator" data-src="assets/video/bar-b23.mp4"><source src="assets/video/bar-b23.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/bar-b23.mp4">Otwórz film Bar / B23</a>.</video><h3 class="film-caption">Bar / B23</h3></article>
+    </div>
+    <details class="other-films">
+      <summary>Filmy w poziomie <span>7 realizacji</span></summary>
+      <div class="films-landscape">
+      <article class="film-card" data-film="niunia-kas"><video class="portfolio-video" width="1280" height="598" poster="assets/video/niunia-kas.jpg" muted loop playsinline controls preload="none" aria-label="Fashion Reel — 2026" data-src="assets/video/niunia-kas.mp4"><source src="assets/video/niunia-kas.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/niunia-kas.mp4">Otwórz film Fashion Reel</a>.</video><h3 class="film-caption">Fashion Reel</h3></article>
+      <article class="film-card" data-film="nespresso-kinoteka"><video class="portfolio-video" width="1280" height="720" poster="assets/video/nespresso-kinoteka.jpg" muted loop playsinline controls preload="none" aria-label="Nespresso × Kinoteka — Kawa i spotkania w Kinotece" data-src="assets/video/nespresso-kinoteka.mp4"><source src="assets/video/nespresso-kinoteka.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/nespresso-kinoteka.mp4">Otwórz film Nespresso × Kinoteka</a>.</video><h3 class="film-caption">Nespresso × Kinoteka</h3></article>
+      <article class="film-card" data-film="greenmax"><video class="portfolio-video" width="1280" height="720" poster="assets/video/greenmax.jpg" muted loop playsinline controls preload="none" aria-label="GreenMax — Materiał ekspercki" data-src="assets/video/greenmax.mp4"><source src="assets/video/greenmax.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/greenmax.mp4">Otwórz film GreenMax</a>.</video><h3 class="film-caption">GreenMax</h3></article>
+      <article class="film-card" data-film="czarek"><video class="portfolio-video" width="1280" height="720" poster="assets/video/czarek.jpg" muted loop playsinline controls preload="none" aria-label="AVORA CORE — podcast intro" data-src="assets/video/czarek.mp4"><source src="assets/video/czarek.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/czarek.mp4">Otwórz film AVORA CORE</a>.</video><h3 class="film-caption">AVORA CORE</h3></article>
+      <article class="film-card" data-film="bigram"><video class="portfolio-video" width="1280" height="720" poster="assets/video/bigram.jpg" muted loop playsinline controls preload="none" aria-label="BIGRAM — Film rekrutacyjny" data-src="assets/video/bigram.mp4"><source src="assets/video/bigram.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/bigram.mp4">Otwórz film BIGRAM</a>.</video><h3 class="film-caption">BIGRAM</h3></article>
+      <article class="film-card" data-film="rozlewnia-metali"><video class="portfolio-video" width="1280" height="720" poster="assets/video/rozlewnia-metali.jpg" muted loop playsinline controls preload="none" aria-label="Rozlewnia Metali — Film firmowy" data-src="assets/video/rozlewnia-metali.mp4"><source src="assets/video/rozlewnia-metali.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/rozlewnia-metali.mp4">Otwórz film Rozlewnia Metali</a>.</video><h3 class="film-caption">Rozlewnia Metali</h3></article>
+      <article class="film-card" data-film="gobrain"><video class="portfolio-video" width="1280" height="720" poster="assets/video/gobrain.jpg" muted loop playsinline controls preload="none" aria-label="GoBrain — Film edukacyjny" data-src="assets/video/gobrain.mp4"><source src="assets/video/gobrain.mp4" type="video/mp4">Twoja przeglądarka nie obsługuje odtwarzacza. <a href="assets/video/gobrain.mp4">Otwórz film GoBrain</a>.</video><h3 class="film-caption">GoBrain</h3></article>
+      </div>
+    </details>
+  </section>
+
+  <section class="case" id="suntago" aria-labelledby="case-title">
+    <div class="wrap section">
+      <header class="case-head">
+        <h2 id="case-title">Strategia</h2>
+        <div class="case-author">
+          <img src="assets/prezka/michal.webp" alt="" width="90" height="90" loading="lazy">
+          <div><h3>Michał Traczyk</h3><p>Strateg i copywriter z ponad 15-letnim doświadczeniem w marketingu.</p></div>
+        </div>
+      </header>
+      <div class="projects" aria-label="Projekty Michała" role="group">
+        <details class="project">
+          <summary>
+            <img src="assets/prezka/suntago-case.jpg" alt="Kadr z sesji Suntago" loading="lazy">
+            <span class="project-copy">
+              <span>Suntago</span>
+              <strong>Social media</strong>
+              <b>+170%</b>
+              <span>wzrost zaangażowania</span>
+              <span class="read-project"><span>Rozwiń projekt</span><span>Zwiń projekt</span></span>
+            </span>
+          </summary>
+          <div class="project-body">
+            <p>Jak utrzymać kontakt z gośćmi między wizytami w parku wodnym?</p>
+            <p>Michał opracował i wdrożył strategię komunikacji. Regularne sesje zdjęciowe połączył z filmami na TikToka i przygodami krokodyla Jaya.</p>
+            <p>Zaangażowanie wzrosło o 170% bez płatnej promocji. Ten poziom utrzymał się przez rok.</p>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <img src="assets/prezka/mbank-mlodzi.jpeg" alt="Kreacja #najlepiej" loading="lazy">
+            <span class="project-copy">
+              <span>mBank</span>
+              <strong>Kampania dla młodych</strong>
+              <b>Silver Effie</b>
+              <span>Finanse, 2020</span>
+              <span class="read-project"><span>Rozwiń projekt</span><span>Zwiń projekt</span></span>
+            </span>
+          </summary>
+          <div class="project-body">
+            <p>Jak opowiedzieć o koncie bankowym osobom w wieku 13–20 lat?</p>
+            <p>Michał współtworzył koncepcję kampanii i koordynował produkcję oraz publikację materiałów. Punktem wyjścia były codzienne sytuacje, choćby sprawdzanie stanu konta podczas wyjścia ze znajomymi.</p>
+            <p>Jesienią mBank był pierwszą marką finansową, którą ta grupa wymieniała z pamięci. Kampania zdobyła srebrną Effie.</p>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <span class="push-art"><img src="assets/prezka/mbank-push.jpeg" alt="Znak ęśąćź w barwach banku" loading="lazy"></span>
+            <span class="project-copy">
+              <span>mBank · „ęśąćź”</span>
+              <strong>Komunikacja kryzysowa</strong>
+              <b>80%</b>
+              <span>pozytywnych komentarzy</span>
+              <span class="read-project"><span>Rozwiń projekt</span><span>Zwiń projekt</span></span>
+            </span>
+          </summary>
+          <div class="project-body">
+            <p>Bank omyłkowo wysłał klientom testowe powiadomienie. 90% komentarzy było negatywnych.</p>
+            <p>Michał wymyślił i zrealizował odpowiedź marki. Litery z wiadomości zastąpiły logo w mediach społecznościowych, a bank z humorem przyznał się do błędu.</p>
+            <p>Po reakcji banku 80% komentarzy miało pozytywny wydźwięk.</p>
+          </div>
+        </details>
+        <details class="project">
+          <summary>
+            <img src="assets/prezka/mbank-ekipa.jpg" alt="Kadr z filmu Ekipy Friza z logo mBanku" loading="lazy">
+            <span class="project-copy">
+              <span>mBank × Ekipa Friza</span>
+              <strong>Współpraca z twórcami</strong>
+              <b>Ponad 60 mln</b>
+              <span>wyświetleń w 14 filmach</span>
+              <span class="read-project"><span>Rozwiń projekt</span><span>Zwiń projekt</span></span>
+            </span>
+          </summary>
+          <div class="project-body">
+            <p>Jak pokazać produkty bankowe, zachowując styl filmów Ekipy?</p>
+            <p>Michał koordynował współpracę i współtworzył pomysły na materiały. W każdym odcinku produkt banku pomagał rozwiązać konkretny problem bohaterów.</p>
+            <p>W ciągu roku 14 filmów Ekipy dla mBanku zebrało łącznie ponad 60 mln wyświetleń.</p>
+          </div>
+        </details>
+      </div>
+      <div class="expertise">
+        <article><h3>Strategia marki</h3><p>Michał analizuje odbiorców i konkurencję. Określa, jak marka mówi, jakie tematy podejmuje i po czym pozna, że komunikacja działa.</p></article>
+        <article><h3>Copywriting i social media</h3><p>Tworzy hasła, scenariusze rolek i teksty postów. Układa kalendarz publikacji i przygotowuje odpowiedzi na trudne pytania odbiorców.</p></article>
+        <article><h3>Kampanie i reklama</h3><p>Dobiera twórców, przygotowuje briefy i koordynuje produkcję. Planuje i prowadzi płatne kampanie na platformach Meta, LinkedIn i TikTok.</p></article>
+      </div>
+      <a class="text-link" href="#strategia">Pakiety strategiczne <span aria-hidden="true">↓</span></a>
+    </div>
+  </section>
 
   <section class="portfolio wrap section" id="realizacje" aria-labelledby="portfolio-title">
-    <div class="section-heading"><div><p class="section-label">Fotografia Krystiana Pakieły</p><h2 id="portfolio-title">Najpierw<br>jemy oczami.</h2></div><p>Jedzenie, kawa, produkt i ludzie, którzy za nimi stoją. Zobacz wybrane kadry z naszego fotograficznego zaplecza.</p></div>
-    <div class="portfolio-grid">
-<a class="shot wide" href="assets/food-62.webp" data-lightbox><img src="assets/food-62.webp" alt="Azjatyckie danie z sezamem i pałeczkami na ciemnym talerzu" width="1600" height="1067" loading="lazy"><span>Smak w detalach <span aria-hidden="true">↗</span></span></a>
-<a class="shot" href="assets/food-46.webp" data-lightbox><img src="assets/food-46-sm.webp" alt="Trzy kolorowe rożki lodów trzymane w dłoni na tle błękitnego nieba" width="680" height="850" loading="lazy"><span>Kolor, który przyciąga <span aria-hidden="true">↗</span></span></a>
-<a class="shot" href="assets/food-37.webp" data-lightbox><img src="assets/food-37-sm.webp" alt="Kawa z mlecznym wzorem, ziarna i wafle na stoliku" width="700" height="467" loading="lazy"><span>Kawa w dobrym świetle <span aria-hidden="true">↗</span></span></a>
-<a class="shot" href="assets/food-13.webp" data-lightbox><img src="assets/food-13-sm.webp" alt="Czekoladowy deser z sosem oprószany cukrem pudrem" width="680" height="850" loading="lazy"><span>Apetyt na słodkie <span aria-hidden="true">↗</span></span></a>
-<a class="shot" href="assets/food-32.webp" data-lightbox><img src="assets/food-32-sm.webp" alt="Kucharz przygotowujący danie w kuchni" width="566" height="850" loading="lazy"><span>Ludzie od kuchni <span aria-hidden="true">↗</span></span></a>
-<a class="shot wide" href="assets/food-56.webp" data-lightbox><img src="assets/food-56.webp" alt="Butelka napoju wśród zielonych jabłek i cytrusów" width="1600" height="1067" loading="lazy"><span>Świeże spojrzenie na markę <span aria-hidden="true">↗</span></span></a>
-</div>
-<div class="gallery-teaser"><div class="teaser-heading"><div><h3>To dopiero przedsmak.</h3><p>65 kadrów. Jeszcze więcej inspiracji dla Twojej marki.</p></div><button class="motion-toggle" type="button" aria-pressed="false" aria-controls="photo-preview">Wstrzymaj ruch zdjęć</button></div><div class="preview-window" id="photo-preview"><div class="preview-track"><div class="preview-group"><a class="preview-shot" href="assets/food-06.webp" data-lightbox><img src="assets/food-06-sm.webp" alt="Kolorowa kompozycja z nachos" width="680" height="850" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-12.webp" data-lightbox><img src="assets/food-12-sm.webp" alt="Deserowe napoje z bitą śmietaną" width="567" height="850" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-17.webp" data-lightbox><img src="assets/food-17-sm.webp" alt="Szef kuchni przy pracy" width="700" height="467" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-37.webp" data-lightbox><img src="assets/food-37-sm.webp" alt="Kawa w filiżance widziana z góry" width="700" height="467" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-46.webp" data-lightbox><img src="assets/food-46-sm.webp" alt="Trzy rożki lodów na tle nieba" width="680" height="850" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-04.webp" data-lightbox><img src="assets/food-04-sm.webp" alt="Świeżo upieczone bułki z ziarnami" width="700" height="467" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-25.webp" data-lightbox><img src="assets/food-25-sm.webp" alt="Kolorowe letnie napoje" width="567" height="850" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-53.webp" data-lightbox><img src="assets/food-53-sm.webp" alt="Czerwony sorbet w rożku" width="680" height="850" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-20.webp" data-lightbox><img src="assets/food-20-sm.webp" alt="Ręcznie robiony makaron" width="567" height="850" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-16.webp" data-lightbox><img src="assets/food-16-sm.webp" alt="Filiżanka kawy na gazecie" width="700" height="700" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-29.webp" data-lightbox><img src="assets/food-29-sm.webp" alt="Czekoladowe wypieki na blasze" width="680" height="850" loading="lazy"><span aria-hidden="true">↗</span></a><a class="preview-shot" href="assets/food-55.webp" data-lightbox><img src="assets/food-55-sm.webp" alt="Zielony napój w butelce" width="586" height="850" loading="lazy"><span aria-hidden="true">↗</span></a></div></div></div></div><details class="full-gallery"><summary><span class="gallery-action">Rozwiń całą galerię</span><span class="gallery-count">65 fotografii do obejrzenia</span></summary><div class="archive-grid" id="archive-gallery">
+    <div class="media-header">
+      <h2 class="display" id="portfolio-title">Fotografia</h2>
+      <p>Moda, beauty, lifestyle i produkt</p>
+    </div>
+    <div class="portfolio-grid" tabindex="0" role="group" aria-label="Wybrane zdjęcia">
+      <a class="shot" href="assets/prezka/moda.webp" data-lightbox><img src="assets/prezka/moda-sm.webp" alt="Model w różowej marynarce i żółtych okularach na tarasie" width="491" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="shot" href="assets/prezka/serum.webp" data-lightbox><img src="assets/prezka/serum-sm.webp" alt="Serum w bursztynowej butelce na piasku" width="533" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="shot" href="assets/prezka/garnitur.webp" data-lightbox><img src="assets/prezka/garnitur-sm.webp" alt="Portret mężczyzny w granatowym garniturze na tle czerwonego światła" width="534" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="shot" href="assets/prezka/biblioteka.webp" data-lightbox><img src="assets/prezka/biblioteka-sm.webp" alt="Kobieta w bieli na krześle przed regałem z książkami" width="531" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="shot" href="assets/prezka/onlybio.webp" data-lightbox><img src="assets/prezka/onlybio-sm.webp" alt="Kosmetyk OnlyBio na tle lśniących włosów" width="450" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+    </div>
+    <div class="gallery-teaser">
+      <div class="teaser-heading">
+        <h3>Więcej kadrów</h3>
+        <button class="motion-toggle" type="button" aria-pressed="false" aria-controls="photo-preview">Wstrzymaj ruch zdjęć</button>
+      </div>
+      <div class="preview-window" id="photo-preview"><div class="preview-track"><div class="preview-group">
+      <a class="preview-shot" href="assets/prezka/portret.webp" data-lightbox><img src="assets/prezka/portret-sm.webp" alt="Portret kobiety w świetle okna" width="640" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/prezka/enduro.webp" data-lightbox><img src="assets/prezka/enduro-sm.webp" alt="Motocyklista na wydmach" width="533" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/prezka/krem.webp" data-lightbox><img src="assets/prezka/krem-sm.webp" alt="Krem ze złotą zakrętką w ciepłym świetle" width="640" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/prezka/thai-wok.webp" data-lightbox><img src="assets/prezka/thai-wok-sm.webp" alt="Zielone pudełko Thai Wok i składniki dania w powietrzu" width="538" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/food-17.webp" data-lightbox><img src="assets/food-17-sm.webp" alt="Szef kuchni przy pracy" width="700" height="467" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/food-46.webp" data-lightbox><img src="assets/food-46-sm.webp" alt="Trzy rożki lodów na tle nieba" width="680" height="850" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/prezka/garnitur.webp" data-lightbox><img src="assets/prezka/garnitur-sm.webp" alt="Portret mężczyzny w granatowym garniturze na tle czerwonego światła" width="534" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/prezka/onlybio.webp" data-lightbox><img src="assets/prezka/onlybio-sm.webp" alt="Kosmetyk OnlyBio na tle lśniących włosów" width="450" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/prezka/moda.webp" data-lightbox><img src="assets/prezka/moda-sm.webp" alt="Model w różowej marynarce i żółtych okularach na tarasie" width="491" height="800" loading="lazy"><span aria-hidden="true">↗</span></a>
+      <a class="preview-shot" href="assets/food-55.webp" data-lightbox><img src="assets/food-55-sm.webp" alt="Zielony napój w butelce" width="586" height="850" loading="lazy"><span aria-hidden="true">↗</span></a>
+      </div></div></div>
+    </div>
+    <details class="full-gallery">
+      <summary><span class="gallery-action">Rozwiń całą galerię</span><span class="gallery-count">74 zdjęcia</span></summary>
+      <div class="archive-grid" id="archive-gallery">
+      <a href="assets/prezka/moda.webp" data-lightbox><img src="assets/prezka/moda-sm.webp" alt="Model w różowej marynarce i żółtych okularach na tarasie" width="491" height="800" loading="lazy"></a>
+      <a href="assets/prezka/serum.webp" data-lightbox><img src="assets/prezka/serum-sm.webp" alt="Serum w bursztynowej butelce na piasku" width="533" height="800" loading="lazy"></a>
+      <a href="assets/prezka/garnitur.webp" data-lightbox><img src="assets/prezka/garnitur-sm.webp" alt="Portret mężczyzny w granatowym garniturze na tle czerwonego światła" width="534" height="800" loading="lazy"></a>
+      <a href="assets/prezka/biblioteka.webp" data-lightbox><img src="assets/prezka/biblioteka-sm.webp" alt="Kobieta w bieli na krześle przed regałem z książkami" width="531" height="800" loading="lazy"></a>
+      <a href="assets/prezka/onlybio.webp" data-lightbox><img src="assets/prezka/onlybio-sm.webp" alt="Kosmetyk OnlyBio na tle lśniących włosów" width="450" height="800" loading="lazy"></a>
+      <a href="assets/prezka/portret.webp" data-lightbox><img src="assets/prezka/portret-sm.webp" alt="Portret kobiety w świetle okna" width="640" height="800" loading="lazy"></a>
+      <a href="assets/prezka/enduro.webp" data-lightbox><img src="assets/prezka/enduro-sm.webp" alt="Motocyklista na wydmach" width="533" height="800" loading="lazy"></a>
+      <a href="assets/prezka/krem.webp" data-lightbox><img src="assets/prezka/krem-sm.webp" alt="Krem ze złotą zakrętką w ciepłym świetle" width="640" height="800" loading="lazy"></a>
+      <a href="assets/prezka/thai-wok.webp" data-lightbox><img src="assets/prezka/thai-wok-sm.webp" alt="Zielone pudełko Thai Wok i składniki dania w powietrzu" width="538" height="800" loading="lazy"></a>
       <a href="assets/food-01.webp" data-lightbox><img src="assets/food-01-sm.webp" alt="Stół z potrawami i dodatkami" width="680" height="850" loading="lazy"></a>
 <a href="assets/food-02.webp" data-lightbox><img src="assets/food-02-sm.webp" alt="Burger z unoszącymi się składnikami" width="566" height="850" loading="lazy"></a>
 <a href="assets/food-03.webp" data-lightbox><img src="assets/food-03-sm.webp" alt="Burger i frytki na ciemnym tle" width="700" height="467" loading="lazy"></a>
@@ -138,55 +277,150 @@
 <a href="assets/food-64.webp" data-lightbox><img src="assets/food-64-sm.webp" alt="Sorbet owocowy z dodatkami" width="568" height="850" loading="lazy"></a>
 <a href="assets/food-65.webp" data-lightbox><img src="assets/food-65-sm.webp" alt="Rożek lodowy w dynamicznej kompozycji" width="566" height="850" loading="lazy"></a>
     </div></details>
-    <p class="source-link">Zdjęcia: Krystian Pakieła. <a href="https://krystianpakiela.pl/foodphotography" target="_blank" rel="noopener noreferrer">Odwiedź portfolio fotografa <span aria-hidden="true">↗</span></a></p>
+    <p class="source-link">Fotografie Krystiana Pakieły. <a href="https://krystianpakiela.pl/" target="_blank" rel="noopener noreferrer">Odwiedź portfolio fotografa <span aria-hidden="true">↗</span></a></p>
   </section>
 
-  <section class="services" id="oferta" aria-labelledby="services-title"><div class="wrap section">
-    <div class="section-heading"><div><p class="section-label">Pomysł. Realizacja. Publikacja.</p><h2 id="services-title">Bierzemy to<br>na siebie.</h2></div><p>Dobra fotografia przyciąga uwagę. Dobra strategia daje jej kierunek. Łączymy jedno z drugim, żeby Twoja marka mówiła spójnym głosem.</p></div>
-    <div class="service-grid">
-      <article><span class="service-symbol" aria-hidden="true">01</span><h3>Strategia</h3><p>Sprawdzamy, do kogo mówisz i co wyróżnia Twoją markę. Układamy pomysły, filary komunikacji i plan działania w social mediach.</p><p class="service-detail">Rekomendacje / taktyka / strategia</p></article>
-      <article><span class="service-symbol" aria-hidden="true">02</span><h3>Video & photo</h3><p>Od koncepcji i organizacji sesji po zdjęcia, nagrania, montaż i gotowe formaty. Pokazujemy Twój produkt, miejsce i ludzi.</p><p class="service-detail">Sesje / rolki / postprodukcja</p></article>
-      <article><span class="service-symbol" aria-hidden="true">03</span><h3>Obsługa</h3><p>Planujemy publikacje, piszemy teksty i prowadzimy profil. Dbamy o regularność, moderację, raportowanie i kolejne rekomendacje.</p><p class="service-detail">Kalendarz / copy / social media</p></article>
+  <section class="services" id="oferta" aria-labelledby="services-title">
+    <div class="wrap section">
+      <div>
+        <h2 id="services-title">Co robimy?</h2>
+        <a class="text-link" href="#pakiety">Porównaj pakiety <span aria-hidden="true">↓</span></a>
+      </div>
+      <div class="service-grid">
+        <article><h3>Strategia</h3><p>Analizujemy odbiorców i konkurencję. Określamy język marki, tematy publikacji i sposób mierzenia efektów.</p></article>
+        <article><h3>Komunikacja</h3><p>Piszemy teksty i scenariusze, prowadzimy profile i koordynujemy współpracę z twórcami.</p></article>
+        <article><h3>Rolki i serie</h3><p>Piszemy i nagrywamy odcinki na Instagram, TikTok i YouTube Shorts.</p></article>
+        <article><h3>Reklamy</h3><p>Montujemy kilka wersji spotu, żeby przetestować różne otwarcia i zakończenia.</p></article>
+        <article><h3>UGC</h3><p>Pokazujemy produkt z perspektywy użytkownika, od rozpakowania po pierwsze użycie.</p></article>
+        <article><h3>Zdjęcia</h3><p>Fotografujemy ludzi i produkty do kampanii, postów i na okładki rolek.</p></article>
+      </div>
     </div>
-    <div class="for-whom"><span>Z kim robimy dobre KOMBO?</span><p>Restauracje. Kawiarnie. Palarnie.<br>Marki spożywcze. Ludzie ze smakiem.</p></div>
-  </div></section>
+  </section>
 
   <section class="pricing wrap section" id="pakiety" aria-labelledby="pricing-title">
-  <div class="section-heading"><div><p class="section-label">Strategia + produkcja + regularność</p><h2 id="pricing-title">Dobre KOMBO.<br>Na Twoich zasadach.</h2></div><p>Zacznij od kierunku, konkretnej sesji albo stałej współpracy. Każdy z tych obszarów możemy wziąć na siebie.</p></div>
-  <nav class="offer-navigation" aria-label="Rodzaje współpracy"><a href="#produkcja">Jedna sesja</a><a href="#abonament">Stała współpraca</a><a href="#strategia">Strategia</a></nav>
-  <section class="strategy-panel offer-block collapsible-offer is-collapsed" id="strategia" aria-labelledby="strategy-title" data-collapsible>
-    <button class="offer-toggle" type="button" aria-expanded="false" aria-controls="strategy-content"><span><i>03</i> Strategia contentowa</span><strong>Rozwiń strategię <b aria-hidden="true">＋</b></strong></button>
-    <div class="offer-content" id="strategy-content">
-    <div class="strategy-heading"><div><p class="offer-kicker">Strategia contentowa</p><h3 id="strategy-title">Dobry content<br>ma swój kierunek.</h3><p class="strategy-lead">Ustalamy, co Twoja marka mówi, komu i po co.</p></div><div class="strategy-owner"><img src="assets/michal.webp" alt="Michał Traczyk" width="900" height="868" loading="lazy"><div><p>Ten obszar prowadzi</p><strong>Michał Traczyk</strong><span>Strategia & copywriting</span></div><p class="owner-experience">15+ lat w marketingu · mBank · PepsiCo · Mondelez</p></div></div>
-    <div class="strategy-packages"><article class="strategy-package"><div class="package-top"><h4>Rekomendacje</h4><span>12 godzin</span></div><p class="package-promise">Sprawdź, co działa.<br>I co warto zmienić.</p><ul><li>Analiza contentu i komunikacji</li><li>Wnioski i obserwacje</li><li>Rekomendowane kolejne kroki</li></ul><div class="package-bottom"><p class="package-price">2 500<span>PLN</span></p><a class="package-link" href="mailto:kontakt@kombounit.pl?subject=Strategia%20%E2%80%94%20Rekomendacje">Porozmawiaj z Michałem <span aria-hidden="true">↗</span></a></div></article><article class="strategy-package"><div class="package-top"><h4>Taktyka</h4><span>32 godziny</span></div><p class="package-promise">Zamień pomysły<br>w plan działania.</p><ul><li>Krótka analiza konkurencji</li><li>Propozycja obecności w social mediach</li><li>Pomysły na content</li></ul><div class="package-bottom"><p class="package-price">5 500<span>PLN</span></p><a class="package-link" href="mailto:kontakt@kombounit.pl?subject=Strategia%20%E2%80%94%20Taktyka">Porozmawiaj z Michałem <span aria-hidden="true">↗</span></a></div></article><article class="strategy-package"><div class="package-top"><h4>Strategia</h4><span>54 godziny</span></div><p class="package-promise">Nadaj komunikacji<br>wspólny kierunek.</p><ul><li>Konkurencja, odbiorcy i insighty</li><li>Big idea, ekosystem i filary contentu</li><li>Publikacje, paid social, KPI i ewaluacja</li></ul><div class="package-bottom"><p class="package-price"><small>od</small> 8 500<span>PLN</span></p><a class="package-link" href="mailto:kontakt@kombounit.pl?subject=Strategia%20%E2%80%94%20Strategia">Porozmawiaj z Michałem <span aria-hidden="true">↗</span></a></div></article></div>
-    </div>
+    <h2 id="pricing-title">Pakiety</h2>
+    <details class="offer-block" name="kombo-offer" id="produkcja">
+      <summary>Jedna sesja<span>Rolki i zdjęcia</span></summary>
+      <p class="offer-lead">Każda sesja obejmuje montaż i przygotowanie materiałów do publikacji.</p>
+      <article class="plan">
+        <h3>KOMBO<small>3 godziny</small></h3>
+        <p class="scope"><span>2 rolki</span><span>8 zdjęć</span></p>
+        <p class="package-price">2 600<span>PLN</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Interesuje%20mnie%20pakiet%20KOMBO" aria-label="Zapytaj o pakiet KOMBO">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="plan">
+        <h3>NOKAUT<small>4–5 godzin</small></h3>
+        <p class="scope"><span>4 rolki</span><span>12 zdjęć</span></p>
+        <p class="package-price">4 600<span>PLN</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Interesuje%20mnie%20pakiet%20NOKAUT" aria-label="Zapytaj o pakiet NOKAUT">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="plan">
+        <h3>FATALITY<small>8 godzin</small></h3>
+        <p class="scope"><span>6 rolek</span><span>16 zdjęć</span></p>
+        <p class="package-price">5 900<span>PLN</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Interesuje%20mnie%20pakiet%20FATALITY" aria-label="Zapytaj o pakiet FATALITY">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+    </details>
+    <details class="offer-block" name="kombo-offer" id="abonament">
+      <summary>Abonament<span>Stała współpraca</span></summary>
+      <p class="offer-lead">Co miesiąc przygotowujemy nowe rolki i zdjęcia.</p>
+      <article class="plan">
+        <h3>Medium</h3>
+        <p class="scope"><span>4 rolki</span><span>12 zdjęć</span></p>
+        <p class="package-price">4 000<span>PLN / miesiąc</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Abonament%20%E2%80%94%20Medium" aria-label="Zapytaj o pakiet Medium">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="plan">
+        <h3>Optimum</h3>
+        <p class="scope"><span>6 rolek</span><span>16 zdjęć</span></p>
+        <p class="package-price">5 200<span>PLN / miesiąc</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Abonament%20%E2%80%94%20Optimum" aria-label="Zapytaj o pakiet Optimum">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="plan">
+        <h3>Content + obsługa</h3>
+        <p class="scope"><span>6 rolek</span><span>16 zdjęć</span><small>Prowadzenie jednego profilu, kalendarz publikacji, teksty, moderacja i raporty.</small></p>
+        <p class="package-price">6 500<span>PLN / miesiąc</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Abonament%20%E2%80%94%20Content%20%2B%20obs%C5%82uga" aria-label="Zapytaj o pakiet Content + obsługa">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+    </details>
+    <details class="offer-block" name="kombo-offer" id="strategia">
+      <summary>Strategia<span>Od audytu po plan komunikacji</span></summary>
+      <p class="offer-lead">Strategię prowadzi Michał Traczyk, strateg i copywriter.</p>
+      <article class="plan">
+        <h3>Rekomendacje<small>12 godzin</small></h3>
+        <p class="scope">Przeprowadzimy audyt treści i komunikacji Twojej marki. Wskażemy, co działa, co wymaga poprawy i od których zmian warto zacząć.</p>
+        <p class="package-price">2 500<span>PLN</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Strategia%20%E2%80%94%20Rekomendacje" aria-label="Zapytaj o pakiet Rekomendacje">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="plan">
+        <h3>Taktyka<small>32 godziny</small></h3>
+        <p class="scope">Przeanalizujemy działania konkurencji i dobierzemy kanały komunikacji dla Twojej marki. Otrzymasz propozycje formatów i pomysły na publikacje w każdym z nich.</p>
+        <p class="package-price">5 500<span>PLN</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Strategia%20%E2%80%94%20Taktyka" aria-label="Zapytaj o pakiet Taktyka">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+      <article class="plan">
+        <h3>Strategia<small>54 godziny</small></h3>
+        <p class="scope">Przeanalizujemy konkurencję, określimy grupy docelowe i poznamy motywacje odbiorców. Na tej podstawie opracujemy główną ideę komunikacji (Big Idea), filary tematyczne oraz plan publikacji i płatnych kampanii. Ustalimy wskaźniki sukcesu (KPI) i sposób oceny wyników.</p>
+        <p class="package-price"><small>od</small> 8 500<span>PLN</span></p>
+        <a href="mailto:kontakt@kombounit.pl?subject=Strategia%20%E2%80%94%20Strategia" aria-label="Zapytaj o pakiet Strategia">Zapytaj <span aria-hidden="true">↗</span></a>
+      </article>
+    </details>
+    <p class="offer-footnote">Potrzebujesz innego zestawu? <a class="email-link" href="mailto:kontakt@kombounit.pl?subject=Reklamy%20i%20UGC">Napisz do nas.</a> Zakres, terminy i warunki rozliczenia ustalimy przed rozpoczęciem współpracy.</p>
   </section>
-  <section class="production-panel offer-block" id="produkcja" aria-labelledby="production-title">
-    <div class="offer-heading"><div><p class="offer-kicker">Produkcja jednorazowa</p><h3 id="production-title">Jedna sesja.<br>Konkretna porcja contentu.</h3></div><p>Nowe menu, premiera produktu albo świeże materiały do komunikacji. Wybierz skalę produkcji.</p></div>
-    <div class="production-packages"><article class="production-package"><div class="package-top"><h4>KOMBO</h4><span>3 godziny</span></div><div class="package-quantities"><p><strong>2</strong><span>rolki</span></p><span class="quantity-plus" aria-hidden="true">+</span><p><strong>8</strong><span>zdjęć</span></p></div><p class="package-explanation">Sesja, montaż i gotowe formaty.</p><div class="package-bottom"><p class="package-price">2 600<span>PLN</span></p><a class="button outline" href="mailto:kontakt@kombounit.pl?subject=Interesuje%20mnie%20pakiet%20KOMBO">Zapytaj o KOMBO <span aria-hidden="true">↗</span></a></div></article><article class="production-package"><div class="package-top"><h4>NOKAUT</h4><span>4–5 godzin</span></div><div class="package-quantities"><p><strong>4</strong><span>rolki</span></p><span class="quantity-plus" aria-hidden="true">+</span><p><strong>12</strong><span>zdjęć</span></p></div><p class="package-explanation">Sesja, montaż i gotowe formaty.</p><div class="package-bottom"><p class="package-price">4 600<span>PLN</span></p><a class="button outline" href="mailto:kontakt@kombounit.pl?subject=Interesuje%20mnie%20pakiet%20NOKAUT">Zapytaj o NOKAUT <span aria-hidden="true">↗</span></a></div></article><article class="production-package"><div class="package-top"><h4>FATALITY</h4><span>8 godzin</span></div><div class="package-quantities"><p><strong>6</strong><span>rolek</span></p><span class="quantity-plus" aria-hidden="true">+</span><p><strong>16</strong><span>zdjęć</span></p></div><p class="package-explanation">Sesja, montaż i gotowe formaty.</p><div class="package-bottom"><p class="package-price">5 900<span>PLN</span></p><a class="button outline" href="mailto:kontakt@kombounit.pl?subject=Interesuje%20mnie%20pakiet%20FATALITY">Zapytaj o FATALITY <span aria-hidden="true">↗</span></a></div></article></div>
-  </section>
-  <section class="monthly-panel offer-block collapsible-offer is-collapsed" id="abonament" aria-labelledby="monthly-title" data-collapsible>
-    <button class="offer-toggle" type="button" aria-expanded="false" aria-controls="monthly-content"><span><i>02</i> Abonament miesięczny</span><strong>Rozwiń abonament <b aria-hidden="true">＋</b></strong></button>
-    <div class="offer-content" id="monthly-content">
-    <div class="offer-heading"><div><p class="offer-kicker">Abonament miesięczny</p><h3 id="monthly-title">Twoja marka.<br>Regularnie w kadrze.</h3></div><p>Stała porcja zdjęć i rolek. A jeśli potrzebujesz więcej wsparcia — również planowanie i prowadzenie profilu.</p></div>
-    <div class="monthly-packages"><article class="monthly-package"><div class="monthly-top"><p>Regularna obecność</p><h4>Medium</h4></div><div class="monthly-count"><strong>4 rolki</strong><span>+</span><strong>12 zdjęć</strong></div><ul><li>4 rolki i 12 zdjęć co miesiąc</li></ul><div class="package-bottom"><p class="package-price">4 000<span>PLN / miesiąc</span></p><a class="button outline" href="mailto:kontakt@kombounit.pl?subject=Abonament%20%E2%80%94%20Medium">Zapytaj o współpracę <span aria-hidden="true">↗</span></a></div></article><article class="monthly-package"><div class="monthly-top"><p>Więcej materiałów</p><h4>Optimum</h4></div><div class="monthly-count"><strong>6 rolek</strong><span>+</span><strong>16 zdjęć</strong></div><ul><li>6 rolek i 16 zdjęć co miesiąc</li></ul><div class="package-bottom"><p class="package-price">5 200<span>PLN / miesiąc</span></p><a class="button outline" href="mailto:kontakt@kombounit.pl?subject=Abonament%20%E2%80%94%20Optimum">Zapytaj o współpracę <span aria-hidden="true">↗</span></a></div></article><article class="monthly-package managed"><div class="monthly-top"><p>Produkcja i prowadzenie profilu</p><h4>Content + obsługa</h4></div><div class="monthly-count"><strong>6 rolek</strong><span>+</span><strong>16 zdjęć</strong></div><ul><li>Kalendarz publikacji na cały miesiąc</li><li>Copy, moderacja i raportowanie</li><li>Obsługa jednego profilu</li></ul><div class="package-bottom"><p class="package-price">6 500<span>PLN / miesiąc</span></p><a class="button dark" href="mailto:kontakt@kombounit.pl?subject=Abonament%20%E2%80%94%20Content%20%2B%20obs%C5%82uga">Zapytaj o współpracę <span aria-hidden="true">↗</span></a></div></article></div>
-    </div>
-  </section>
-  <div class="offer-footnote"><p>Zakres, terminy i warunki rozliczenia ustalimy przed rozpoczęciem współpracy.</p></div>
-</section>
 
   <section class="team" id="duet" aria-labelledby="team-title"><div class="wrap section">
-    <div class="team-intro"><p class="section-label">Michał Traczyk & Krystian Pakieła</p><h2 id="team-title">Kim jesteśmy?</h2><p class="team-lead"><strong>KOMBO.unit</strong> tworzy kolektyw doświadczony w obszarze contentu — strategii oraz produkcji.</p><div class="team-bios"><p><strong>Michał</strong> ma ponad 15 lat doświadczenia w marketingu w największych agencjach na pozycjach strategicznych, copywriterskich i project managementowych.</p><p><strong>Krystian</strong> posiada ugruntowaną pozycję w świecie foto i video, tworząc content dla największych marek.</p></div></div>
-    <div class="team-grid"><article class="person"><img src="assets/michal.webp" alt="Michał Traczyk" width="900" height="868" loading="lazy"><div class="person-info"><p>Strategia & kontakt</p><h3>Michał Traczyk</h3></div></article><article class="person"><img src="assets/krystian.webp" alt="Krystian Pakieła" width="734" height="1100" loading="lazy"><div class="person-info"><p>Fotografia & video</p><h3>Krystian Pakieła</h3></div></article></div>
-    <div class="experience"><h3>Zaufali nam</h3><div class="brand-groups"><div><p>Strategia contentowa</p><p class="brands">mBank &nbsp; PepsiCo &nbsp; Mondelez &nbsp; Orlen &nbsp; Suntago &nbsp; SKYN &nbsp; Decathlon &nbsp; Lewiatan</p></div><div><p>Produkcja contentu</p><p class="brands">Rossmann &nbsp; Samsung &nbsp; Thai Wok &nbsp; Polsat &nbsp; TVP &nbsp; Smolna Club &nbsp; Segway &nbsp; mono.pl</p></div></div></div>
+    <div class="team-intro">
+      <h2 id="team-title">Kim jesteśmy?</h2>
+      <div class="team-grid">
+        <article class="person"><h3>Krystian<br>Pakieła</h3><p>Operator, Art Director i fotograf. Odpowiada za zdjęcia, światło i montaż.</p></article>
+        <article class="person"><h3>Michał<br>Traczyk</h3><p>Strateg i copywriter. Od ponad 15 lat pracuje w marketingu. Tworzy koncepcje i scenariusze.</p></article>
+      </div>
+    </div>
+    <img class="duo" src="assets/prezka/duet.webp" alt="Michał i Krystian w okularach przeciwsłonecznych na tle dinozaura" width="1250" height="1250" loading="lazy">
   </div></section>
+  <section class="experience wrap section" aria-labelledby="clients-title">
+    <h2 id="clients-title">Wybrane marki</h2>
+    <div class="brand-groups">
+      <div><h3>Strategia i kreacja</h3><p>Michał Traczyk</p>
+        <ul class="brands">
+          <li><img src="assets/prezka/mbank.webp" loading="lazy" alt="mBank"></li>
+          <li><img src="assets/prezka/pepsico.webp" loading="lazy" alt="PepsiCo"></li>
+          <li><img src="assets/prezka/mondelez.webp" loading="lazy" alt="Mondelēz"></li>
+          <li><img src="assets/brands/orlen.jpg" loading="lazy" alt="ORLEN"></li>
+          <li><img src="assets/prezka/suntago.webp" loading="lazy" alt="Suntago"></li>
+          <li><img src="assets/prezka/skyn.webp" loading="lazy" alt="SKYN"></li>
+          <li><img src="assets/brands/decathlon.svg" loading="lazy" alt="Decathlon"></li>
+          <li><img src="assets/brands/lewiatan.png" loading="lazy" alt="Lewiatan"></li>
+        </ul>
+      </div>
+      <div><h3>Produkcja foto i wideo</h3><p>Krystian Pakieła</p>
+        <ul class="brands">
+          <li><img src="assets/prezka/rossmann.webp" loading="lazy" alt="Rossmann"></li>
+          <li><img src="assets/prezka/samsung.webp" loading="lazy" alt="Samsung"></li>
+          <li><img src="assets/brands/thai.svg" loading="lazy" alt="Thai Wok"></li>
+          <li><img src="assets/prezka/polsat.webp" loading="lazy" alt="Polsat"></li>
+          <li><img src="assets/brands/tvp.svg" loading="lazy" alt="TVP"></li>
+          <li><span>Smolna Club</span></li>
+          <li><img src="assets/brands/segway.png" loading="lazy" alt="Segway"></li>
+          <li><img src="assets/brands/muno.svg" loading="lazy" alt="Muno.pl"></li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  <section class="contact wrap section" id="kontakt" aria-labelledby="contact-title">
-    <p class="section-label">Poznajmy się przy kawie.</p><h2 id="contact-title">POGADAJMY<span aria-hidden="true">↗</span></h2>
-    <div class="contact-grid"><div><p class="contact-lead">Masz dobry produkt?<br>Zróbmy mu dobry content.</p><p>Opowiedz nam o swojej marce. Ustalimy, czego potrzebujesz i jak możemy Ci pomóc.</p></div><div class="contact-data"><a class="email" href="mailto:kontakt@kombounit.pl">kontakt@kombounit.pl</a><a class="phone" href="tel:+48696444162">+48 696 444 162</a><p>Michał Traczyk · współpraca i strategia</p><a class="button dark" href="assets/KOMBO-kontakt.vcf" download>Zapisz kontakt w telefonie <span aria-hidden="true">↓</span></a></div></div>
+  <section class="contact section" id="kontakt" aria-labelledby="contact-title">
+    <img class="deal-photo" src="assets/prezka/deal.webp" srcset="assets/prezka/deal-sm.webp 960w, assets/prezka/deal.webp 2180w" sizes="100vw" loading="lazy" width="2180" height="1458" alt="">
+    <div class="wrap">
+    <h2 id="contact-title">Zróbmy deal</h2>
+    <div class="contact-grid"><div><p class="contact-lead">Co chcesz nakręcić?</p><p>Podeślij brief albo opowiedz o pomyśle. Dobierzemy formaty, ustalimy termin i przygotujemy wycenę.</p></div><div class="contact-data"><a class="email" href="mailto:kontakt@kombounit.pl">kontakt@kombounit.pl</a><a class="phone" href="tel:+48696444162">+48 696 444 162</a><p>Michał Traczyk · współpraca i strategia</p><a class="button dark" href="assets/KOMBO-kontakt.vcf" download>Zapisz kontakt w telefonie <span aria-hidden="true">↓</span></a></div></div>
+    </div>
   </section>
 </main>
-<footer class="wrap footer"><a class="logo" href="#"><img src="assets/kombo-unit.svg" width="1804" height="164" alt="KOMBO.unit"></a><p>Strategia. Video & photo. Obsługa.</p><a href="#main">Do góry <span aria-hidden="true">↑</span></a></footer>
+<footer class="wrap footer"><a class="logo" href="#"><img src="assets/kombo-11.svg" width="1162" height="164" alt="KOMBO.unit"></a><p>Strategia. Wideo. Reklamy. UGC.</p><a href="#main">Do góry <span aria-hidden="true">↑</span></a></footer>
+<dialog id="showreel" aria-label="Showreel KOMBO">
+  <button class="reel-close" type="button" aria-label="Zamknij showreel" autofocus>×</button>
+  <video width="540" height="960" playsinline controls preload="none" aria-label="Showreel" poster="assets/prezka/showreel.jpg" src="assets/video/showreel.mp4"></video>
+</dialog>
 <dialog id="lightbox" aria-label="Podgląd fotografii"><button class="lightbox-close" aria-label="Zamknij podgląd fotografii">✕</button><img id="lightbox-image" alt="" width="1600" height="1600"><p id="lightbox-caption"></p></dialog>
 </body>
 </html>

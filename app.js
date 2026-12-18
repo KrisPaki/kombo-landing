@@ -1,3 +1,20 @@
+const menu = document.querySelector('.menu');
+const nav = document.querySelector('.nav');
+menu.addEventListener('click', () => {
+  const open = menu.getAttribute('aria-expanded') !== 'true';
+  menu.setAttribute('aria-expanded', String(open));
+  if (open) nav.querySelector('.nav-links a').focus();
+});
+nav.addEventListener('click', event => {
+  if (event.target.closest('a')) menu.setAttribute('aria-expanded', 'false');
+});
+nav.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') {
+    menu.setAttribute('aria-expanded', 'false');
+    menu.focus();
+  }
+});
+
 const lightbox = document.querySelector('#lightbox');
 const image = document.querySelector('#lightbox-image');
 const caption = document.querySelector('#lightbox-caption');
@@ -59,13 +76,19 @@ gallery.addEventListener('toggle', () => {
 updatePhotoMotion();
 
 // Autoplay only visible videos. Native controls retain pause, sound and fullscreen.
+const reelDialog = document.querySelector('#showreel');
+const reelPlayer = reelDialog.querySelector('video');
+const pauseFilms = document.querySelector('.pause-films');
+let reelsPaused = reducedMotion.matches;
 const videos = [...document.querySelectorAll('.portfolio-video')];
 const visibleVideos = new Set();
 const manuallyPaused = new WeakSet();
 const explicitPlay = new WeakSet();
 function synchronizeVideos() {
   for (const video of videos) {
-    const shouldPlay = visibleVideos.has(video) && !document.hidden && !lightbox.open && !manuallyPaused.has(video) && (!reducedMotion.matches || explicitPlay.has(video));
+    const paused = video.closest('#reels') ? reelsPaused : reducedMotion.matches;
+    const shouldPlay = visibleVideos.has(video) && !document.hidden && !lightbox.open && !reelDialog.open
+      && !manuallyPaused.has(video) && (!paused || explicitPlay.has(video));
     if (shouldPlay) video.play().catch(() => {});
     else video.pause();
   }
@@ -73,9 +96,17 @@ function synchronizeVideos() {
 for (const video of videos) {
   video.muted = true;
   video.addEventListener('pause', () => {
-    if (visibleVideos.has(video) && !document.hidden && !lightbox.open && !reducedMotion.matches && !video.ended) manuallyPaused.add(video);
+    if (visibleVideos.has(video) && !document.hidden && !lightbox.open && !reelDialog.open && !video.ended) {
+      manuallyPaused.add(video);
+      explicitPlay.delete(video);
+    }
+    updateReelControl();
   });
-  video.addEventListener('play', () => { manuallyPaused.delete(video); explicitPlay.add(video); });
+  video.addEventListener('play', () => {
+    manuallyPaused.delete(video);
+    if (reducedMotion.matches || reelsPaused) explicitPlay.add(video);
+    updateReelControl();
+  });
   video.addEventListener('volumechange', () => {
     if (!video.muted) for (const other of videos) if (other !== video) other.muted = true;
   });
@@ -95,31 +126,49 @@ document.addEventListener('visibilitychange', () => {
 });
 new MutationObserver(synchronizeVideos).observe(lightbox, { attributes: true, attributeFilter: ['open'] });
 reducedMotion.addEventListener('change', () => {
+  reelsPaused = reducedMotion.matches;
   photosPaused = reducedMotion.matches;
   if (reducedMotion.matches) videos.forEach(video => explicitPlay.delete(video));
   updatePhotoMotion();
+  updateReelControl();
   synchronizeVideos();
 });
 
-// Optional service sections stay quiet until a visitor asks for the details.
-const offerSections = [...document.querySelectorAll('[data-collapsible]')];
-function setOfferState(section, open, focusToggle = false) {
-  const toggle = section.querySelector('.offer-toggle');
-  section.classList.toggle('is-collapsed', !open);
-  toggle.setAttribute('aria-expanded', String(open));
-  toggle.querySelector('strong').firstChild.textContent = open
-    ? (section.id === 'strategia' ? 'Zwiń strategię ' : 'Zwiń abonament ')
-    : (section.id === 'strategia' ? 'Rozwiń strategię ' : 'Rozwiń abonament ');
-  if (focusToggle) toggle.focus({ preventScroll: true });
+const reels = [...document.querySelectorAll('#reels video')];
+function updateReelControl() {
+  const running = reels.some(v => !v.paused) || (!reelsPaused && reels.some(v => !manuallyPaused.has(v)));
+  pauseFilms.textContent = running ? 'Wstrzymaj rolki' : 'Odtwórz rolki';
+  pauseFilms.classList.toggle('paused', !running);
 }
-for (const section of offerSections) {
-  section.querySelector('.offer-toggle').addEventListener('click', () => {
-    setOfferState(section, section.classList.contains('is-collapsed'));
-  });
+pauseFilms.addEventListener('click', () => {
+  reelsPaused = !pauseFilms.classList.contains('paused');
+  for (const v of reels) {
+    explicitPlay.delete(v);
+    manuallyPaused.delete(v);
+  }
+  synchronizeVideos();
+  updateReelControl();
+});
+updateReelControl();
+
+document.querySelector('.play-reel').addEventListener('click', () => {
+  reelDialog.showModal();
+  synchronizeVideos();
+  reelPlayer.currentTime = 0;
+  reelPlayer.play().catch(() => {});
+});
+reelDialog.querySelector('button').addEventListener('click', () => reelDialog.close());
+reelDialog.addEventListener('click', event => {
+  if (event.target === reelDialog) reelDialog.close();
+});
+reelDialog.addEventListener('close', () => {
+  reelPlayer.pause();
+  synchronizeVideos();
+});
+
+function openLinkedOffer() {
+  const offer = document.getElementById(location.hash.slice(1));
+  if (offer?.matches('details.offer-block')) offer.open = true;
 }
-for (const link of document.querySelectorAll('.offer-navigation a')) {
-  link.addEventListener('click', () => {
-    const target = document.querySelector(link.hash);
-    if (target?.matches('[data-collapsible]')) setOfferState(target, true);
-  });
-}
+window.addEventListener('hashchange', openLinkedOffer);
+openLinkedOffer();
