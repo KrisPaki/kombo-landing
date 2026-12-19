@@ -311,9 +311,10 @@ body:has(dialog[open]) { overflow:hidden }
 .brand-groups { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:4vw }
 .brand-groups>div { border-top:2px solid; padding-top:20px }
 .brand-groups p { margin:4px 0 20px; color:var(--small-red); font-weight:600 }
-.brands { list-style:none; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding:0; gap:1px; background:var(--line) }
-.brands li { background:var(--paper); min-height:clamp(94px,8vw,146px); display:grid; place-items:center }
-.brands img { width:76%; height:clamp(44px,3.8vw,72px); object-fit:contain; mix-blend-mode:multiply; filter:grayscale(1) contrast(1.45) }
+.brands { list-style:none; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); padding:0; gap:1px; background:var(--paper); isolation:isolate; overflow:hidden }
+/* Keep blending separate from image filters on mobile Safari. */
+.brands li { mix-blend-mode:multiply; background:white; box-shadow:1px 0 #cdcdc8, 0 1px #cdcdc8; min-height:clamp(94px,8vw,146px); display:grid; place-items:center }
+.brands img { width:76%; height:clamp(44px,3.8vw,72px); object-fit:contain; filter:grayscale(1) contrast(1.45) }
 .brands img[alt="Polsat"] { filter:grayscale(1) brightness(.55) contrast(12) }
 .brands img[alt="Thai Wok"] { filter:brightness(0) }
 .brands img[alt="TVP"],.brands img[alt="Muno.pl"] { width:60% }
